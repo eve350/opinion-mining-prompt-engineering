@@ -1,0 +1,44 @@
+[
+  {
+    "id": "tr03929",
+    "text": "This mostly routine fact-based TV drama gets a boost from the fine performance by Cole. This is the story of a highly trained military man, unhappy with his wife and children, fakes his demise and runs off with the other woman. To support her in the manner in which she is accustomed he robs banks. Predictable, but not a bad watch.",
+    "label": "positive",
+    "difficulty": "negation",
+    "cue": "Negation and contrast: 'routine' and 'predictable' are outweighed by 'fine performance' and 'not a bad watch', so the overall verdict is favorable."
+  },
+  {
+    "id": "tr02205",
+    "text": "Of course, \"Flatley\" is already not exactly the ideal name for a dancer, but I think Michael is really pushing the irony envelope with this new title: \"Feet of Flames\" One really can't resist recommending Desenex Foot Spray to the retiring (and clearly, ailing) Flatley. I might add that, much like that cheering London crowd (per review below), I too am enthusiastic about this being his last live performance. \"Hinting that it may be his last live performance, Flatley is cheered on by an enthusiastic London crowd.\" Perry Seibert, All Movie Guide",
+    "label": "negative",
+    "difficulty": "sarcasm",
+    "cue": "Sarcasm: the apparent praise is ironic; the reviewer is happy that this is the dancer's last performance."
+  },
+  {
+    "id": "tr03118",
+    "text": "This movie is just plain silly. Almost every scene has some bit of humor: running gags, slapstick, and great jokes. The acting isn't that great, and the plot is cliche, but the jokes more than make up for that. If you have a chance to see this movie, I recommend that you do.",
+    "label": "positive",
+    "difficulty": "mixed",
+    "cue": "Mixed opinion: weak acting and a cliche plot, but the jokes make up for it and the reviewer recommends the film."
+  },
+  {
+    "id": "tr05825",
+    "text": "Technically abominable (with audible \"pops\" between scenes)and awesomely amateurish, \"Flesh\" requires a lot of patience to sit through and will probably turn off most viewers; but the dialogue rings amazingly true and Joe Dallesandro, who exposes his body in almost every scene, also gives an utterly convincing performance. A curio, to be sure, but the more polished \"Trash\", made two years later, is a definite step forward. I suggest you watch that instead. (*1/2)",
+    "label": "negative",
+    "difficulty": "mixed",
+    "cue": "Contrast: some praise for the dialogue and the lead actor, but 'technically abominable', a 1.5-star rating and advice to watch another film instead."
+  },
+  {
+    "id": "tr10853",
+    "text": "Worst horror film ever but funniest film ever rolled in one you have got to see this film it is so cheap it is unbeliaveble but you have to see it really!!!! P.s watch the carrot",
+    "label": "positive",
+    "difficulty": "sarcasm",
+    "cue": "Ironic praise: 'worst horror film ever' means 'so bad it is fun', and the reviewer insists that you have to see it."
+  },
+  {
+    "id": "tr20325",
+    "text": "A movie has rarely left me as cold as this one. There is not a bit of tension, not a second of fear, not a moment we jump, even a little bit. The girl is cute, yeah. That's it. Was that worth a movie ? I knew it wasn't supposed to be a great movie, but I was at least expecting one.",
+    "label": "negative",
+    "difficulty": "negation",
+    "cue": "Negation: 'not a bit of tension, not a second of fear'; the only praise ('the girl is cute') is immediately dismissed."
+  }
+]

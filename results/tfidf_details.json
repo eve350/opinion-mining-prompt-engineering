@@ -1,0 +1,54 @@
+{
+  "tfidf-logreg": {
+    "best_params": {
+      "clf__C": 16
+    },
+    "cv_f1": 0.9041,
+    "train_seconds": 57.9,
+    "full_test_accuracy": 0.9083,
+    "full_test_size": 24789,
+    "top_negative": [
+      "worst",
+      "bad",
+      "boring",
+      "awful",
+      "the worst",
+      "poor",
+      "terrible",
+      "waste",
+      "worse",
+      "horrible",
+      "nothing",
+      "dull",
+      "ridiculous",
+      "no",
+      "stupid"
+    ],
+    "top_positive": [
+      "great",
+      "excellent",
+      "amazing",
+      "perfect",
+      "hilarious",
+      "fun",
+      "wonderful",
+      "today",
+      "brilliant",
+      "superb",
+      "enjoyed",
+      "enjoyable",
+      "best",
+      "the best",
+      "loved"
+    ]
+  },
+  "tfidf-svm": {
+    "best_params": {
+      "clf__C": 1
+    },
+    "cv_f1": 0.9057,
+    "train_seconds": 55.9,
+    "full_test_accuracy": 0.9101,
+    "full_test_size": 24789
+  }
+}

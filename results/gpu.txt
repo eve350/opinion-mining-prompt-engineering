@@ -1,0 +1,2 @@
+Tesla T4
+ollama version is 0.40.21
