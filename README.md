@@ -1,6 +1,6 @@
 # Opinion Mining via Prompt Engineering — Group 17
 
-Introduction to Web Mining, Capstone Project (IPSA).
+Introduction to Web Mining, Capstone Project (HUST).
 Eve CASSAN, Justine COLLIN, Kenza BOUAZA, Rime MAAROUFI.
 
 We test whether small local LLMs (Llama3 8B Instruct and Mistral 7B Instruct, 4-bit, run locally
